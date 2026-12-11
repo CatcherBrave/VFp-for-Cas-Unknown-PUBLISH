@@ -20,7 +20,7 @@ A language pack for Casualties: Unknown which enhances the game's immersion.
   “沙—丘…不吃 水果……朋—友 吃…不吃 水果？”
 
   [其余名为VFp-CHS的版本]
-  这是早期文案，仅适配 Demo 0.7.1 游戏及测试版世界观。现已停止支持和维护，仅供参考学习。
+  这是早期文案，仅适配 Demo-7.0.1 及测试版世界观。现已停止支持和维护，仅供参考学习。
 
 =====================================
   本语言包及其衍生版本采用 CC BY-NC-SA 4.0 协议，
